@@ -2,13 +2,13 @@
 
 ## Highlights
 
--🎮 Discussion on game development and server requirements.
--📅 Importance of recruitment videos for team growth.
--🛠️ Need for better organization in Discord channels.
--📈 Streaming comeback plan introduced by team member.
--🚀 Ideas for promotional content and community engagement.
--💻 Developer vs. Builder challenge proposed for fun.
--⚙️ Suggestions for improving team communication and task management.
+- 🎮 Discussion on game development and server requirements.
+- 📅 Importance of recruitment videos for team growth.
+- 🛠️ Need for better organization in Discord channels.
+- 📈 Streaming comeback plan introduced by team member.
+- 🚀 Ideas for promotional content and community engagement.
+- 💻 Developer vs. Builder challenge proposed for fun.
+- ⚙️ Suggestions for improving team communication and task management.
 
 
 ## Key Insights
